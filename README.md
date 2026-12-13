@@ -4,7 +4,7 @@ Um jogo da memória interativo desenvolvido para navegador com a temática de s�
 
 ## 🔗 Acesse o Projeto
 
-* **Jogar online:** [Clique aqui para jogar](https://github.io)
+* **Jogar online:** [Clique aqui para jogar](https://valdecir2025.github.io/jogo-da-memoria-series/)
 * **Repositório do código:** [GitHub - Valdecir2025](https://github.com)
 
 ## 🎮 Como Jogar
